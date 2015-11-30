@@ -15,16 +15,14 @@ Please use the following format when listing resources
 ***
 
 
->
-- _**Lesson on Transitioning to the HPC**_
+    Lesson on Transitioning to the HPC
 - https://github.com/fasrc/DataC-HPC-genomics/blob/master/lessons/0.HPC-introduction.md
 - **Format:** Lesson
 - **Authors/organization:** Bob Freeman, ACI-REF
 - **Comments:** This is a lesson that was a part of a Data Carpentry genomics lessons. It's to teach the cloud computing component and takes about 1 hour to teach.
 
 
->
-- _**Notre Dame's Entry-level wiki**_
+    Notre Dame's Entry-level wiki
 - http://wiki.crc.nd.edu/wiki/index.php/Main_Page
 - **Format:** Web site
 - **Authors/organization:** Notre Dame's Center for Research Computing
