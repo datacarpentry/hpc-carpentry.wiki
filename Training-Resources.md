@@ -12,13 +12,14 @@ Please use the following format when listing resources
 - **Comments:** Any additional comments you think are relevant
 
 #### Introductory materials
-
+***
 **Topic:** Transitioning to HPC
 - **Link:** https://github.com/fasrc/DataC-HPC-genomics/blob/master/lessons/0.HPC-introduction.md
 - **Format:** Lesson
 - **Time:** 
 - **Authors/organization:** Bob Freeman, ACI-REF
----
+
 
 
 #### More advanced topics
+***
