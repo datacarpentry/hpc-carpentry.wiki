@@ -21,6 +21,7 @@ _**Lesson on Transitioning to the HPC**_
 - **Authors/organization:** Bob Freeman, ACI-REF
 - **Comments:** This is a lesson that was a part of a Data Carpentry genomics lessons. It's to teach the cloud computing component and takes about 1 hour to teach.
 
+>
 _**Notre Dame's Entry-level wiki**_
 - http://wiki.crc.nd.edu/wiki/index.php/Main_Page
 - **Format:** Web site
