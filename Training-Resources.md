@@ -3,6 +3,7 @@
 These are existing or under development resources for training in HPC. This is a wiki, so anyone can add to it. Please list useful resources you're aware of!
 
 Please use the following format when listing resources
+
 **Topic:** general topic being covered, e.g. 'Intro to the HPC for Biologists'
 - **Link:** URL
 - **Format:** e.g lesson, slides, video
@@ -17,7 +18,7 @@ Please use the following format when listing resources
 - **Format:** Lesson
 - **Time:** 
 - **Authors/organization:** Bob Freeman, ACI-REF
-
+---
 
 
 #### More advanced topics
