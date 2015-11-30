@@ -6,8 +6,7 @@ Please use the following format when listing resources
 
 **Topic:** general topic being covered, e.g. 'Intro to the HPC for Biologists'
 - **Link:** URL
-- **Format:** e.g lesson, slides, video
-- **Time:** e.g. how much time does it take to teach or watch
+- **Format:** e.g lesson, slides, video, web page
 - **Authors/organization:**
 - **Comments:** Any additional comments you think are relevant
 
@@ -15,11 +14,16 @@ Please use the following format when listing resources
 #### Introductory materials
 ***
 
-- _**Topic: Transitioning to HPC**_
-- **Link:** https://github.com/fasrc/DataC-HPC-genomics/blob/master/lessons/0.HPC-introduction.md
+- _**Transitioning to HPC lesson**_
+- https://github.com/fasrc/DataC-HPC-genomics/blob/master/lessons/0.HPC-introduction.md
 - **Format:** Lesson
-- **Time:** 
 - **Authors/organization:** Bob Freeman, ACI-REF
+- **Comments:** This is a lesson that was a part of a Data Carpentry genomics lessons. It's to teach the cloud computing component and takes about 1 hour to teach.
+
+-_**Notre Dame's Entry-level wiki**_
+- http://wiki.crc.nd.edu/wiki/index.php/Main_Page
+- **Format:** Web site
+- **Authors/organization:** Notre Dame's Center for Research Computing
 
 
 ***
