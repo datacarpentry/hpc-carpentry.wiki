@@ -31,9 +31,15 @@ _**Oklahoma State HPCC new user tutorial**_
 - https://hpcc.okstate.edu/content/new-user-tutorial
 - also  https://osu-hpcc.github.io/New-User-Tutorial/loggingin.html 
 - and example submission scripts (slowly adding from our old site)  https://github.com/OSU-HPCC/example_submission_scripts 
-- **Format:** website 
-- **Authors/organization:** OK State HPCC team
+- **Format:** website/github repository 
+- **Authors/organization:** Dana Brunson and OK State HPCC team
 - **Comments:**  We're transitioning our old wiki instructions on everything to github, slowly.  
+
+**Supercomputing in Plain English** 
+- **Link:** http://www.oscer.ou.edu/education.php
+- **Format:** videos, slides, written instructions
+- **Authors/organization:** Henry Neeman, OU Supercomputing Center for Education and Research
+- **Comments:** Runs live every 2 years, can't post new videos without good closed captioning. 
 
 
 ***
