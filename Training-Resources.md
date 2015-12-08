@@ -27,6 +27,14 @@ _**Notre Dame's Entry-level wiki**_
 - **Format:** Web site
 - **Authors/organization:** Notre Dame's Center for Research Computing
 
+_**Oklahoma State HPCC new user tutorial**_
+- https://hpcc.okstate.edu/content/new-user-tutorial
+- also  https://osu-hpcc.github.io/New-User-Tutorial/loggingin.html 
+- and example submission scripts (slowly adding from our old site)  https://github.com/OSU-HPCC/example_submission_scripts 
+- **Format:** website 
+- **Authors/organization:** OK State HPCC team
+- **Comments:**  We're transitioning our old wiki instructions on everything to github, slowly.  
+
 
 ***
 #### More advanced topics
