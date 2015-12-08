@@ -41,6 +41,11 @@ _**Oklahoma State HPCC new user tutorial**_
 - **Authors/organization:** Henry Neeman, OU Supercomputing Center for Education and Research
 - **Comments:** Runs live every 2 years, can't post new videos without good closed captioning. 
 
+**HPC@LSU Moodle-based Tutorials**
+- **Link:** http://moodle.hpc.lsu.edu
+- **Format:** Moodle-based tutorials with examples and self-assessments.
+- **Authors/organization: HPC@LSU User support staff.
+- **Comments:** Creative Commons licensed materials open to anyone with a Google account. Topics include: basic Linux environment; PBS job management; backgrounding and distributing work; programming; and application specific coverage. The Moodle source files are available from customization to local environments.
 
 ***
 #### More advanced topics
