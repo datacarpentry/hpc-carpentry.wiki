@@ -20,9 +20,6 @@ _**Lesson on Transitioning to the HPC**_
 - **Format:** Lesson
 - **Authors/organization:** Bob Freeman, ACI-REF
 - **Comments:** This is a lesson that was a part of a Data Carpentry genomics lessons. It's to teach the cloud computing component and takes about 1 hour to teach.
-+ HPC101 - Intro to HPC : Provides an overview of what HPC is all about. HPC systems are described to provide a background on their characteristics and capabilities. Examples of various problems that are worked with HPC are presented to provide examples of how HPC is used
-+ HPC102 - Remote Access with SSH : This course covers the use of SSH for remote access, ranging from interactive log ins to establishing secure tunnels through firewalls. Familiarity with the concepts of TCP/IP and ports, client/servers, network address translation (NAT), and firewall principles is assumed.
-
 
 _**Notre Dame's Entry-level wiki**_
 - http://wiki.crc.nd.edu/wiki/index.php/Main_Page
@@ -48,6 +45,8 @@ _**Oklahoma State HPCC new user tutorial**_
 - **Format:** Moodle-based tutorials with examples and self-assessments.
 - **Authors/organization:** HPC@LSU User Support staff.
 - **Comments:** Creative Commons licensed materials open to anyone with a Google account. Topics include: basic Linux environment; PBS job management; backgrounding and distributing work; programming; and application specific coverage. The Moodle source files are available from customization to local environments.
++ HPC101 - Intro to HPC : Provides an overview of what HPC is all about. HPC systems are described to provide a background on their characteristics and capabilities. Examples of various problems that are worked with HPC are presented to provide examples of how HPC is used
++ HPC102 - Remote Access with SSH : This course covers the use of SSH for remote access, ranging from interactive log ins to establishing secure tunnels through firewalls. Familiarity with the concepts of TCP/IP and ports, client/servers, network address translation (NAT), and firewall principles is assumed.
 
 ***
 #### More advanced topics
